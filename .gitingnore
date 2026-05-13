@@ -1,0 +1,3 @@
+echo .vs/
+echo bin/
+echo obj/

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11620.152 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZPG-uvod", "ZPG-uvod.csproj", "{37F47BEE-4249-6B30-A712-41979E9894D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37F47BEE-4249-6B30-A712-41979E9894D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37F47BEE-4249-6B30-A712-41979E9894D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37F47BEE-4249-6B30-A712-41979E9894D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37F47BEE-4249-6B30-A712-41979E9894D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA313375-CC0E-4E5C-B1F8-EF002DEEEE01}
+	EndGlobalSection
+EndGlobal
